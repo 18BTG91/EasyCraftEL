@@ -1050,6 +1050,56 @@ const PLAN_SCALES: [u32; 6] = [20, 50, 100, 200, 400, 500];
 /// The texts of the logo box in EasyEL's title blocks.
 const DEFAULT_LOGO_TEXTS: [&str; 2] = ["FastEL / EasyEL", "www.pkdata.se"];
 
+/// EasyCraftEL's logotype, in the title blocks instead of EasyEL's name and web
+/// address: a lightning bolt in this colour (seen on white and black paper alike)
+/// and the name.
+const OWN_LOGO_TEXT: &str = "EasyCraftEL";
+const OWN_LOGO_COLOR: [u8; 3] = [240, 170, 0];
+
+fn own_logo() -> Vec<Mark> {
+    const BOLT: [[f32; 2]; 7] = [[4.0, 0.0], [0.6, 5.8], [3.0, 5.8], [1.8, 10.0], [5.8, 3.8], [3.4, 3.8], [5.4, 0.0]];
+    let mut bolt = Mark::new(Tool::Path, BOLT[0], BOLT[0]);
+    let outline: Vec<[f32; 2]> = BOLT.iter().map(|p| [p[0] - BOLT[0][0], p[1] - BOLT[0][1]]).collect();
+    // The outline too, in the same colour: the logotype is fitted by it.
+    bolt.segments = (0..outline.len()).map(|i| [outline[i], outline[(i + 1) % outline.len()]]).collect();
+    bolt.fills = vec![outline];
+    bolt.color = Some(OWN_LOGO_COLOR);
+    vec![bolt, drawing_text([7.5, 7.5], 5.0, OWN_LOGO_TEXT.into())]
+}
+
+/// Whether `mark` is part of EasyCraftEL's logotype.
+fn is_own_logo(mark: &Mark) -> bool {
+    (mark.tool == Tool::Text && mark.text == OWN_LOGO_TEXT) || (mark.tool == Tool::Path && mark.color == Some(OWN_LOGO_COLOR) && !mark.fills.is_empty())
+}
+
+/// EasyCraftEL's logotype in the box of a title block where EasyEL's name
+/// ("FastEL / EasyEL") stands, the name and web address taken away.
+fn own_logo_in(marks: &mut Vec<Mark>) {
+    let anchors: Vec<(String, Pos2)> = marks
+        .iter()
+        .filter(|mark| mark.tool == Tool::Text && mark.text.trim() == DEFAULT_LOGO_TEXTS[0])
+        .map(|mark| (mark.sheet.clone(), mark_bounds(mark).center()))
+        .collect();
+    for (sheet, anchor) in anchors {
+        let segments: Vec<[Pos2; 2]> =
+            marks.iter().filter(|mark| mark.sheet == sheet && mark.tool != Tool::Text).flat_map(|mark| geometry::shapes(mark).segments).collect();
+        let height = marks
+            .iter()
+            .find(|mark| mark.sheet == sheet && mark.tool == Tool::Text && mark.text.trim() == DEFAULT_LOGO_TEXTS[0])
+            .map_or(5.0, |mark| mark_bounds(mark).height().max(0.1));
+        // The box is a few text heights big, whatever the drawing's scale.
+        let area = cell_around(&segments, anchor).filter(|area| area.width() < height * 40.0 && area.height() < height * 20.0);
+        let in_box = |mark: &Mark| area.map_or(mark_bounds(mark).center().distance(anchor) < height * 4.0, |area| area.contains(mark_bounds(mark).center()));
+        marks.retain(|mark| !(mark.sheet == sheet && mark.tool == Tool::Text && DEFAULT_LOGO_TEXTS.contains(&mark.text.trim()) && in_box(mark)));
+        let room = area.unwrap_or_else(|| egui::Rect::from_center_size(anchor, Vec2::new(height * 9.0, height * 2.0)));
+        let mut logo = fitted_logo(&own_logo(), room, 1, 1, 80.0);
+        for mark in &mut logo {
+            mark.sheet.clone_from(&sheet);
+        }
+        marks.extend(logo);
+    }
+}
+
 impl NewWizard {
     /// The frame folder EasyEL's guide lists for `kind`.
     fn folder(kind: commands::NewWizardKind) -> &'static str {
@@ -3385,7 +3435,8 @@ impl Studio {
 
     fn open_original_example(&mut self, title: &str, bytes: &[u8]) {
         match fcw_import::import_drawing(bytes) {
-            Ok((marks, skipped)) => {
+            Ok((mut marks, skipped)) => {
+                own_logo_in(&mut marks);
                 self.adopt_fcw_background(bytes);
                 self.status = format!(
                     "{title} · FCW-delimport: {} objekt, {skipped} överhoppade poster",
@@ -6241,7 +6292,7 @@ impl Studio {
         let Some(anchor) = self
             .marks
             .iter()
-            .find(|mark| mark.sheet == frame && mark.tool == Tool::Text && mark.text == DEFAULT_LOGO_TEXTS[0])
+            .find(|mark| mark.sheet == frame && mark.tool == Tool::Text && (mark.text == DEFAULT_LOGO_TEXTS[0] || mark.text == OWN_LOGO_TEXT))
             .map(|mark| mark_bounds(mark).center())
         else {
             return;
@@ -6251,7 +6302,11 @@ impl Studio {
         let Some(area) = cell_around(&segments, anchor) else {
             return;
         };
-        self.marks.retain(|mark| !(mark.sheet == frame && mark.tool == Tool::Text && DEFAULT_LOGO_TEXTS.contains(&mark.text.as_str())));
+        self.marks.retain(|mark| {
+            !(mark.sheet == frame
+                && ((mark.tool == Tool::Text && DEFAULT_LOGO_TEXTS.contains(&mark.text.as_str()))
+                    || (is_own_logo(mark) && area.contains(mark_bounds(mark).center()))))
+        });
         let marks = match symbol {
             Some(symbol) => symbol.marks,
             None => rows.iter().enumerate().map(|(row, text)| drawing_text([0.0, row as f32 * 7.5], 5.0, (*text).to_string())).collect(),
@@ -6307,6 +6362,7 @@ impl Studio {
                 marks.extend(head);
             }
         }
+        own_logo_in(&mut marks);
         // Installation: the paper frame at the drawing's scale, the plan being in mm.
         if let Some(scale) = self.frame_scale {
             for mark in &mut marks {
@@ -18898,6 +18954,24 @@ fn own_hotkeys_from_a_script() {
 }
 
 #[test]
+fn frames_and_examples_carry_the_easycraftel_logo() {
+    let easyel = |marks: &[Mark]| marks.iter().any(|mark| DEFAULT_LOGO_TEXTS.iter().any(|text| mark.text.contains(text)));
+    let own = |marks: &[Mark]| marks.iter().filter(|mark| is_own_logo(mark)).count();
+    let mut studio = Studio::default();
+    studio.insert_frame("Kretsschema - 1-9 A-E.FCT", false);
+    assert!(!easyel(&studio.marks));
+    assert_eq!(own(&studio.marks), 2);
+    // The logotype sits in the title block's logo box, inside the frame.
+    let frame = studio.marks.iter().filter(|mark| !is_own_logo(mark)).map(mark_bounds).reduce(egui::Rect::union).unwrap();
+    assert!(studio.marks.iter().filter(|mark| is_own_logo(mark)).all(|mark| frame.contains_rect(mark_bounds(mark))));
+    for &(title, bytes) in demo_drawings::drawings() {
+        let mut example = Studio::default();
+        example.open_original_example(title, bytes);
+        assert!(!easyel(&example.marks), "{title}");
+    }
+}
+
+#[test]
 fn new_drawing_guide_changes_the_logo() {
     let mut studio = Studio::default();
     let mut wizard = NewWizard::new(commands::NewWizardKind::Installation);
@@ -19150,4 +19224,3 @@ fn outlets_in_an_easyel_drawing_are_full_size_and_lock_to_its_walls() {
     let square = (turn - along.y.atan2(along.x).to_degrees()).rem_euclid(90.0);
     assert!(square < 1.0 || square > 89.0, "{turn}");
 }
-
