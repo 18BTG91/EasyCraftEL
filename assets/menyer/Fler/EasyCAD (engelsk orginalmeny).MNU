@@ -1,0 +1,350 @@
+File:
+New Drawing...:|NEW;
+Open...	^O:|OPEN;
+Save	^S:|SAVE;
+Save As...	^A:|SAVEAS;
+Bookmarks>:
+ Edit Bookmarks...:|BOOKMARK;
+ Open Prior:|OPENBP;
+ Open Current:|OPENBC;
+ Open Next:|OPENBN;
+ Search Files...:|SEARCH;
+-----------:
+Print...	^P:|PRINT;
+Print Setup...:|PRINTSU;
+File Notes...:|NOTES;
+-----------:
+Convert Files...:|CONVF;
+Protect...:|PROTECT;
+-----------:
+Restore... :|RESTORE;
+Discard... :|DISCARD;
+Rename...  :|RENAME;
+Delete...  :|DELETE;
+--------:
+Menu...    :|MENU;
+Script...  :|SCRIPT;
+Template...:|TEMPLATE;
+--------:
+!1,0:|;
+--------:
+Exit    :|EXIT;
+Menyer:
+Vertikalt (stående) kretsschema:|ELMENU;#Menyer\vertik.mnu;
+Horisontellt (liggande) kretsschema:|ELMENU;#Menyer\horison.mnu;
+Installation:|ELMENU;#Menyer\insta.mnu;
+Larm:|ELMENU;#Menyer\larm.mnu;
+Enlinje:|ELMENU;#Menyer\enlinje.mnu;
+Pneumatik:|ELMENU;#Menyer\fluid.mnu;
+EasyCAD:|ELMENU;#Menyer\easycad.mnu;
+----------:
+Fler...:|othermenus;
+Clip:
+Undo	^Z:~UNDO;
+Redo	^Y:~REDO;
+Redo All:~REDOA;
+Flip:|FLIP;
+--------:
+Copy	^C:|CLIPCOPY;
+Cut	^X:|CLIPCUT;
+Paste	^V:|PASTE;
+Options...:|CLIPOPT;
+View:
+Redraw:~REDRAW;
+Background:~BKGND;
+Change Origin:|ORIGIN;
+Set View Name:|SVNAME;;
+------------:
+Pan View    :~PAN;^D;^D;
+Zoom Window :~ZWIN;^D;^D;
+Zoom Center :~ZCEN;^D;
+Zoom In     :~ZIN;^D;
+Zoom Out    :~ZOUT;^D;
+Zoom Width  :~ZWID;^D;
+Zoom Height :~ZHGT;^D;
+Zoom Extents:~ZEXT;
+Zoom Named  :~ZNAME;^D;
+Zoom Text   :~ZTEXT;^D;
+Zoom Last   :~ZLAST;
+Draw:
+Line:|LINE;
+Lines>:
+ Line:|LINE;
+ Double Lines:|DBLN;
+ Perpendicular:|LNPRP;
+ Perpendicular at length:|LNPRPL;
+ Tangent to two entities:|TANGENT;
+Circles>:
+ Center and Point On:|CIRP;
+ Diameter and Center:|CIRD;
+ Radius and Center  :|CIRR;
+ 2 Point Circle:|CIR2;
+ 3 Point Circle:|CIR3;
+ -----------:
+ Tangent to 2 entities:|CIRTAN2;
+ Tangent to 3 entities:|CIRTAN3;
+ Donut:|DONUT;
+Arcs>:
+ Center, Start, End   :|ARCS;
+ Center and Radius    :|ARCR;
+ Start, Middle and End:|ARC3;
+ Start, End and Bulge :|ARCB;
+ Chained:|CARCD;
+ Wedge (Pie section):|ARCW;
+Text>:
+ Text:|TEXT;
+ File Text:|TFILE;
+ Keep Hgt && Ang:|KEEPTHA;
+Paths and Polys>:
+ Box             :|BOX;
+ Path            :|PATH;
+ Polygon         :|POLY;
+ Regular Polygon :|RPOLY;
+Splines and SPolys>:
+ Bezier          :|BEZ;
+ Cubic B-Spline  :|SPLINE;
+ Cubic B-SPoly   :|SPOLY;
+ Parabolic Spline:|PSPLINE;
+ Parabolic SPoly :|PSPOLY;
+Ellipses       >:
+ Center and Axis Points   :|ELIPP;
+ Circle at Angle to Window:|ELIPC;
+ Center and Inclination   :|ELIPI;
+ Elliptical Arc           :|ELIPA;
+Point:|POINT;
+-----------:
+Fillets/Chamfer/Offset>:
+ Fillet Only:|FIL;
+ Fillet && Trim:|TFIL;
+ Chamfer Only:|CHAM;
+ Chamfer && Trim:|TCHAM;
+ -----------:
+ Offset Chain:|OFFSET;
+ Offset One:|OFFSET1;
+ Offset Copy:|OFFSETCPY;
+Dimensions      >:
+ Linear    :|DIML;
+ Horizontal:|DIMH;
+ Vertical  :|DIMV;
+ Parallel  :|DIMP;
+ Angular   :|DIMA;
+ Radius    :|DIMR;
+ Diameter  :|DIMD;
+Arrows>:
+ Path (bends):|PATHA;
+ Line (single):|LINEA;
+ Arc (arrow to end):|ARCA;
+ Arc (arrow from start):|ARCAS;
+ Spline:|SPLINEA;
+Double Arrows>:
+ Path (bend):|PATHDA;
+ Line (single):|LINEDA;
+ Arc:|ARCDA;
+ Spline:|SPLINEDA;
+------------:
+MultiPoly  :|MPOLY2;
+Insert Part...:|PART;
+Draw Symbol...:|INSSYMD;
+Insert Picture...:|PICT;
+Edit:
+Erase:|ERASE;
+Edit...:|EDIT;
+Dynamic Edit:|DYNEDIT;
+Change...:|CHANGE;
+Change>:
+ Color:|CHANGEC;
+ to Color of SymRef:|CHGCBB;
+ Fill (2nd) color:|CHANGEC2;
+ Pen Thickness:|CHANGEPT;
+ Layer:|CHANGEL;
+ Line Style:|CHANGELS;
+ Fill Style:|CHANGEFS;
+ Line Width...:|CHANGELW;
+ Dimension Style...:|CHANGED;
+ Text...:|CHANGETX;
+ Text Properties...:|CHANGET;
+ Arrowhead...:|AHEAD;
+------------:
+Drag         :|DRAG;
+Move         :|MOVE;
+Stretch      :|STRETCH;
+Scale        :|SCALE;
+ScaleXY      :|SCALEXY;
+Rotate       :|ROTATE;
+Connect      :|CONNECT;
+Mirror       :|MIRROR;
+------------:
+Trims>:
+ Trim:|TRIM;
+ Trim to entity:|TRIMTO;
+ Trim to intersection:|TRIMINT;
+ Trim to length:|TRIML;
+Break        :|BREAK;
+Split        :|SPLIT;
+Node Edit>:
+ Insert:|INSNODE;
+ Delete:|DELNODE;
+------------:
+Front	:|FRONT;
+Above	:|ABOVE;
+Below	:|BELOW;
+Back	:|BACK;
+------------:
+Explode      :|EXPLODE;
+Copy:
+Copy:|COPY;
+Scaled Copies:|SCLCPY;
+Rotated Copies:|ROTCPY;
+Mirrored Copies:|MIRCPY;
+Copy to Layer:|LAYERCPY;
+----------   :
+Rectangular Array:|REPEAT;
+Circular Array:|CARY;
+Insert:
+Insert Part...  :|PART;
+Part Array...   :|PARY;
+Circ Part Array...:|CPARY;
+Create Part   :|CPART;
+----------   :
+Group:|GROUP;
+Ungroup:|UNGROUP;
+----------   :
+Sheets...:|SHEET;
+Move to Sheet...:|MOVESHT;
+Copy to Sheet...:|COPYSHT;
+----------   :
+Define Symbol :|DEFSYM;
+Rename Symbols...:|RENSYM;
+List SymDef...   :|LISTSYM;
+Delete SymDef... :|DELSYM;
+Purge Unused Defs...:|PURGESYM;
+Change All SymDefs>:
+ Scale All Defs:|CHANGESS;
+ Change All Color:|CHANGESC;
+ Change All Color By Block:|CHANGESCBB;
+----------   :
+Draw Symbol   :|INSSYMD;
+Define Attribute:|ATTRIB;
+Extract Attributes:|EXTRACT;
+Specs:
+Select Grid... :SGRID;
+Align Grid  :AGRID;
+Angle Grid:GRIDANG;
+Edit Grid...   :EGRID;
+----------  :
+Select Color:COLOR;
+Select Layer...:LAYERDLG;
+Layer Options>:
+ Set Current...:SETLAYER;
+ Hide:HIDE;
+ Show:SHOW;
+ Hide All:HIDEA;
+ Show All:SHOWA;
+ Freeze:FREEZE;
+ Thaw:THAW;
+ Freeze All:FREEZEA;
+ Thaw All:THAWA;
+ List:LISTLYR;
+Line Style:LSTYLE;
+Fill Style:FSTYLE;
+Line Width:LWIDTHD;
+Pen Thickness:PTHICK;
+Color Map>:
+ Load Saved:|LOADCMAP;
+ Save Current:|SAVECMAP;
+ Use Dwg Map:|DWGCMAP;
+----------  :
+Dimension Styles...:DSTYLES;
+Arrowhead Style...:ASTYLE;
+Text Properties...:TSPEC;
+----------  :
+!8,10:|;
+Toggle Frames	^F:FRAMETOG;
+!6,10:|;
+Toggle Crosshairs	^T:XHTOG;
+!9,10:|;
+Toggle Attach:ATCHT;
+Attach mode...:ATCHMODE;
+Select by...   :SELBY;
+Installed XPs...:|XPCFG;
+Screen Tools...:|TOOLS;
+----------  :
+Units...    :UNITS;
+Options...:OPTIONS;
+DWG/DXF...:|ACADOPT;
+Info:
+List:LIST;
+Extents...:|EXTENTS;
+----------:
+Count All:|COUNTA;
+Count:|COUNT;
+----------:
+Coordinate:ID;
+Bearing   :BEARING;
+Distance  :DISTANCE;
+Distance...:DIST2;
+Length along:LENGTH;
+Area      :AREA;
+Calculate :CALC;
+Macros:
+Load Macros...:|LOADMAC;
+Edit Macros...:|EDITMAC;
+Save Macros...:|SAVEMAC;
+Clear Macros:|CLEARM;
+List Variables:|LISTVARS;
+Save Variables:|SAVEVARS;
+Step Debugging>:
+ Step ON:STEP;
+ Step OFF:NOSTEP;
+Mod:
+Endpoint	F5:EPT;^D;
+Center	F4:CEN;^D;
+Midpoint	F3:MID;^D;
+Mid of 2 points:MID2;^D;^D;
+Mid of 2 EPT:MID2;EPT;^D;EPT;^D;
+Mid of 2 CEN:MID2;CEN;^D;CEN;^D;
+------------:
+Nearest point ON	F9:ON;^D;
+Intersection of	F6:INT;^D;^D;
+------------:
+Parallel to	F11:PRL;^D;
+Perpendicular to	F12:PRP;^D;
+Angle to  :ANG;^D;
+Percent Along	F7:%;^D;
+Distance Along	F8:DIST;^D;
+Degrees on:DEG;^D;
+Bearing angle:BRNG;^D;
+Tangent to   :TAN;^D;
+---------------:
+Change @ Ref. Point:REF;
+Same X (vertical):SAMEX;
+Same Y (horizontal):SAMEY;
+---------------------:
+Like	F2:LIKE;^D;
+Keep Like :KEEP;^D;
+Help:
+Contents:HELP;
+Quick Help:QHELP;
+Current command:HELPCON;
+---------------------:
+About EasyCAD...     :VER;
+About our website...:WEBINFO;
+---------------------:
+Guided Tour:|GUIDE;
+#0,ZIN:[Zoom In]~ZIN;2;
+#1,ZOUT:[Zoom Out]~ZOUT;2;
+#2,ZCEN:[Zoom Center]~ZCEN;^D;
+#3,ZWIN:[Zoom Window]~ZWIN;^D;^D;
+#4,ZEXT:[Zoom Extents]~ZEXT;
+#5,ZTEXT:[Zoom Text]~ZTEXT;^D;
+#6,DYNPAN:[Dynamic pan/zoom]~DYNPAN;
+#7,ZLAST:[Zoom Last]~ZLAST;
+#8,LAYERS:[Layer]~LAYERDLG;
+#9,LSTYLES:[Line Style]~LSTYLEDLG;
+#10,FSTYLES:[Fill Style]~FSTYLEDLG;
+#11,DSTYLE:[Dimension Style]~DSTYLES;
+#12,TSPEC:[Text Specs]~TSPEC;
+#13,COLOR:[Select color]~COLORDLG;
+#14,SHEETS:[Sheets]|SHEET;
+#15,SELBY:[Set Select By Mode]~SELBY;
+#16,HELP:[Help]~HELPCON;

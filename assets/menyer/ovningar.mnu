@@ -1,0 +1,128 @@
+Grunder CAD del 1>:
+ Övning 1 - Rita linjer:|LOADM;#Symbol\Ovning\CAD\huset\hus1.fcw;
+ Övning 2 - Rita med snap (stegavstånd):|LOADM;#Symbol\Ovning\CAD\huset\hus2.fcw;
+ Övning 3 - Rita med punktlåsningar:|LOADM;#Symbol\Ovning\CAD\box\punkt1.fcw;
+ Övning 4 - Punktlåsning ändpunkt:|LOADM;#Symbol\Ovning\CAD\box\box2.fcw;
+ Övning 5 - Punktlåsning mittpunkt:|LOADM;#Symbol\Ovning\CAD\box\box3.fcw;
+ ----:
+ Övning 6 - Cirkel och ändpunkt:|LOADM;#Symbol\Ovning\CAD\box\cirkel_x1.fcw;
+ Övning 7 - Cirkel och ändpunkt:|LOADM;#Symbol\Ovning\CAD\box\cirkel_x2.fcw;
+ Övning 8 - Cirkel och centrumpunkt:|LOADM;#Symbol\Ovning\CAD\box\cirkel_x3.fcw;
+ ----:
+ Övning 9 - Punktlåsning korspunkt:|LOADM;#Symbol\Ovning\CAD\box\kors1.fcw;
+ Övning 10 - Punktlåsning korspunkt:|LOADM;#Symbol\Ovning\CAD\box\kors2.fcw;
+ ----:
+ Övning 11 - Rita med koordinater:|LOADM;#Symbol\Ovning\CAD\huset\hus3.fcw;
+ Övning 12 - Relativa koordinater:|LOADM;#Symbol\Ovning\CAD\huset\hus4.fcw;
+ Övning 13 - Polära koordinater:|LOADM;#Symbol\Ovning\CAD\huset\hus5.fcw;
+ ----:
+ Övning 14 - Rita med exakta mått:|LOADM;#Symbol\Ovning\CAD\box\box1.fcw;
+ Övning 15 - Allt på en gång:|LOADM;#Symbol\Ovning\CAD\box\box4.fcw;
+ ----:
+ Övning 16 - Använda referenspunkt (REF):|LOADM;#Symbol\Ovning\CAD\box\boxhole1.fcw;
+ ----:
+ Övning 17 - Skriva text:|LOADM;#Symbol\Ovning\CAD\box\text1.fcw;
+ Övning 18 - Redigera text:|LOADM;#Symbol\Ovning\CAD\box\text2.fcw;
+Grunder CAD del 2>:
+ Övning 1 - Kopiera spegla:|LOADM;#Symbol\Ovning\CAD\box\boxhole2.fcw;
+ ----:
+ Övning 2 - Lager - tända och släcka:|LOADM;#Symbol\Ovning\CAD\box\lager1.fcw;
+ Övning 3 - Lager - skapa:|LOADM;#Symbol\Ovning\CAD\box\lager2.fcw;
+ ----:
+ Övning 4 - Färg - rita nya objekt:|LOADM;#Symbol\Ovning\CAD\box\farg1.fcw;
+ Övning 5 - Färg - ändra färg på objekt:|LOADM;#Symbol\Ovning\CAD\box\farg2.fcw;
+ Övning 6 - Fyllnadsstil:|LOADM;#Symbol\Ovning\CAD\box\fyllning1.fcw;
+ Övning 7 - Uppritningsordning:|LOADM;#Symbol\Ovning\CAD\box\front1.fcw;
+ ----:
+ Övning 8 - Rita cirkel:|LOADM;#Symbol\Ovning\CAD\box\cirkel1.fcw;
+ Övning 9 - Rita båge:|LOADM;#Symbol\Ovning\CAD\box\bage1.fcw;
+ Övning 10 - Kopiera:|LOADM;#Symbol\Ovning\CAD\box\kopiera1.fcw;
+ Övning 11 - Flytta:|LOADM;#Symbol\Ovning\CAD\box\flytta1.fcw;
+ Övning 12 - Tänj:|LOADM;#Symbol\Ovning\CAD\box\tanj1.fcw;
+ ----:
+ Övning 13 - Trimma:|LOADM;#Symbol\Ovning\CAD\box\trimma1.fcw;
+ Övning 14 - Trimma till korsning:|LOADM;#Symbol\Ovning\CAD\box\trimma2.fcw;
+ Övning 15 - Bryt:|LOADM;#Symbol\Ovning\CAD\box\bryt1.fcw;
+ ----:
+ Övning 16 - Runda av hörn:|LOADM;#Symbol\Ovning\CAD\box\rundahorn1.fcw;
+ Övning 17 - Klipp av hörn:|LOADM;#Symbol\Ovning\CAD\box\rundahorn2.fcw;
+Grunder installation>:
+ Övning 1 - Rita yttervägg:|LOADM;#Symbol\Ovning\installation\hus1.fcw;
+ Övning 2 - Rita innervägg:|LOADM;#Symbol\Ovning\installation\hus2.fcw;
+ Övning 3 - Rita dörrar och fönster:|LOADM;#Symbol\Ovning\installation\hus3.fcw;
+ ----:
+ Övning 4 - Offset och fixa hörn:|LOADM;#Symbol\Ovning\CAD\Avancerat\Offset1.fcw;
+ ----:
+ Övning 5 - Kronomkopplare och uttag:|LOADM;#Symbol\Ovning\installation\installation1.fcw;
+ Övning 6 - På avstånd från hörn:|LOADM;#Symbol\Ovning\installation\installation2.fcw;
+ Övning 7 - Lamputtag och lamputlopp:|LOADM;#Symbol\Ovning\installation\installation3.fcw;
+ Övning 8 - Placera elcentral:|LOADM;#Symbol\Ovning\installation\installation4.fcw;
+ ----:
+ Övning 9 - Rita stamledning:|LOADM;#Symbol\Ovning\installation\installation5.fcw;
+ Övning 10 - Rita ledning:|LOADM;#Symbol\Ovning\installation\installation6.fcw;
+ Övning 11 - Avsluta mot stamledning:|LOADM;#Symbol\Ovning\installation\installation7.fcw;
+Grunder kretsschema>:
+ Övning 1 - Inkommande matning:|LOADM;#Symbol\Ovning\kretsschema\krets1.fcw;
+ Övning 2 - Motordrift kraftdel:|LOADM;#Symbol\Ovning\kretsschema\krets2.fcw;
+ Övning 3 - Matning 230V manöverspänning:|LOADM;#Symbol\Ovning\kretsschema\krets3.fcw;
+ ----:
+ Övning 4 - Matningslinjer för manöverspänning:|LOADM;#Symbol\Ovning\kretsschema\krets4.fcw;
+ Övning 5 - Kontaktor:|LOADM;#Symbol\Ovning\kretsschema\krets5.fcw;
+ Övning 6 - Start- och stoppknapp:|LOADM;#Symbol\Ovning\kretsschema\krets6.fcw;
+ Övning 7 - Linjer för självhållning:|LOADM;#Symbol\Ovning\kretsschema\krets7.fcw;
+ Övning 8 - Kontakt för självhållning:|LOADM;#Symbol\Ovning\kretsschema\krets8.fcw;
+----:
+META Elektroteknik>:
+ Tips till övning 1-4:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips1-4.html;
+ Övning 1 - Trappomkopplare:|LOADM;#Symbol\Ovning\Elektroteknik\ovn1\uppgift.fcw;
+ Övning 2 - Trappomkopplare och uttag:|LOADM;#Symbol\Ovning\Elektroteknik\ovn2\uppgift.fcw;
+ Övning 3 - Korskopplare:|LOADM;#Symbol\Ovning\Elektroteknik\ovn3\uppgift.fcw;
+ Övning 4 - Kron- och trappomkopplare:|LOADM;#Symbol\Ovning\Elektroteknik\ovn4\uppgift.fcw;
+ ----:
+ Tips till övning 5-6:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips5-6.html; 
+ Övning 5 - Installationsövning:|LOADM;#Symbol\Ovning\Elektroteknik\ovn5\uppgift.fcw;
+ Övning 6 - Installationsövning:|LOADM;#Symbol\Ovning\Elektroteknik\ovn6\uppgift.fcw;
+ ----:
+ Tips till övning 7:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips7.html;
+ Övning 7 - Lampor och strömställare:|LOADM;#Symbol\Ovning\Elektroteknik\ovn7\uppgift.fcw; 
+ ----:
+ Tips till övning 8:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips8.html; 
+ Övning 8 - Uttag:|LOADM;#Symbol\Ovning\Elektroteknik\ovn8\uppgift.fcw;
+ ----:
+ Tips till övning 9:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips9.html; 
+ Övning 9 - Självhållning:|LOADM;#Symbol\Ovning\Elektroteknik\ovn9\uppgift.fcw;
+ ----:
+ Tips till övning 10:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips10.html;
+ Övning 10 - Fram-back:|LOADM;#Symbol\Ovning\Elektroteknik\ovn10\uppgift.fcw;
+ ----:
+ Tips till övning 11:|OPENDOC;#Symbol\Ovning\Elektroteknik\tips11.html;
+ Övning 11 - Y/D-start:|LOADM;#Symbol\Ovning\Elektroteknik\ovn11\uppgift.fcw;
+META Elinstallation>:
+ Övning 9.3 - enpolig strömbrytare:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning3.FCW;
+ Övning 9.4 - trappomkopplare:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning4.FCW;
+ Övning 9.6 - installation trappomkopplare:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning6.FCW;
+ Övning 9.7 - installation vägguttag:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning7.FCW;
+ Övning 9.8 - installation belysning:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning8.FCW;
+ Övning 9.9 - installation korskopplare:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning9.FCW;
+ Övning 9.10 - installation belysning:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning10.FCW;
+ Övning 9.11 - installation uttag:|LOADM;#Symbol\Ovning\MetaElinstallation\Ovning11.FCW;
+ Övning 11.1 - ROT:|LOADM;#Symbol\Ovning\MetaElinstallation\ROT1.FCW;
+----:
+Inkopplingsschema>:
+ Skapa nytt:|loadm;#Symbol\Ovning\inkopplingsschema\inkopplinginst.fcw;
+ ----:
+ Exempel 1 - Lampa:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_lampa.fcw;
+ Exempel 2 - Kronomkopplare:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_kron.fcw;
+ Exempel 3 - Trappomkastare:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_trapp.fcw;
+ Exempel 4 - Korskopplare:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_kors.fcw;
+ ----:
+ Exempel 5 - Motordrift:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_motor1.fcw;
+ Exempel 6 - Motorskyddsbrytare:|LOADM;#Symbol\Ovning\inkopplingsschema\Exempel_motor2.fcw;
+----:
+Installationsvägg>:
+ Vägg rak:|LOADM;#Symbol\Ovning\Lab\Vaggrak.FCW;
+ Vägg i vinkel:|LOADM;#Symbol\Ovning\Lab\Vaggvinkel.FCW;
+ med dörr västerhängd :|LOADM;#Symbol\Ovning\Lab\VaggVanster.FCW;
+ med dörr högerhängd:|LOADM;#Symbol\Ovning\Lab\VaggHoger.FCW;
+----:
+Visa planritning i Sketchup Viewer:|SKETCHUP;

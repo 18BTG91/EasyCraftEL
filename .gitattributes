@@ -1,0 +1,12 @@
+*.fcw binary
+*.FCW binary
+*.fct binary
+*.FCT binary
+*.lyr binary
+*.mnu binary
+*.MNU binary
+*.cmn binary
+*.bin binary
+*.dwg binary
+*.dxf binary
+*.txt -text

@@ -1,0 +1,389 @@
+Arkiv(L):
+Ny ritning:|ELNEWWIZARDINST;
+Öppna...	^O:|OPEN;
+Spara	^S:~SAVE;
+Spara som...:|SAVEAS;
+--------:
+Exportera DWG:|INSTDWGOUT;
+DWG/DXF-inställningar...:|ACADOPT;
+--------:
+Linjetjocklek...:|ELPRINTW;
+Skriv ut...	^P:|ELPRINT;
+Skapa PDF:|PDFOUT;
+Färginställning PDF:|PDFOUTOPT;
+-----------:
+Backup...:|elasave;
+-----------:
+Anteckningar (sparas i ritningen):|ELNOTES;
+-----------:
+!1,0:|;
+-----------:
+Avsluta:|EXIT;
+Menyer:
+Vertikalt kretsschema (vanligast):|ELMENU;#Menyer\vertik.mnu;
+Horisontellt kretsschema:|ELMENU;#Menyer\horison.mnu;
+------------:
+Installation:|ELMENU;#Menyer\insta.mnu;
+Larm:|ELMENU;#Menyer\larm.mnu;
+Brandlarm SBF 1021:|ELMENU;#Menyer\SBF2.mnu;
+Styr && regler på planritning:ELMENU;#Menyer\fler\Styr och regler på planritning.mnu;
+Tillfällig el:ELMENU;#Menyer\fler\TillfalligEl.mnu;
+Utrymning:|ELMENU;#Menyer\Utrymning.mnu;
+------------:
+Enlinje && huvudledning:|ELMENU;#Menyer\enlinje.mnu;
+Pneumatik och hydraulik:|ELMENU;#Menyer\fluid.mnu;
+Driftkort, styr && regler:|ELMENU;#Menyer\Fler\Styr och regler.mnu;
+Elektronik:|ELMENU;#Menyer\Fler\Elektronik.mnu;
+KNX:|ELMENU;#Menyer\fler\KNX.mnu;
+------------:
+Teleregistrering:|ELMENU;#Menyer\fler\Teleregistrering.mnu;
+Teleregistrering 2006:|ELMENU;#Menyer\fler\Teleregistrering 2006.mnu;
+------------:
+Utbildning - inkopplingsschema:|ELMENU;#Menyer\fler\Utbildning - inkopplingsschema.mnu;
+------------:
+EasyCAD:|ELMENU;#Menyer\easycad.mnu;
+EasyCAD (engelsk orginalmeny):|ELMENU;#Menyer\fler\EasyCAD (engelsk orginalmeny).mnu;
+Inställning:
+Ritningsinställningar:|newopt;
+Stegavstånd (Snap)>:
+ 1000 mm:~steg1001;
+ 500 mm:~steg1002;
+ 250 mm:~steg1004;
+ 125 mm:~steg1008;
+ 100 mm:~steg1010;
+ 50 mm:~steg1020;
+Rutmönster (Grid)>:
+ Välj... :SGRID;
+ Flytta  :AGRID;
+ Ändra...:EGRID;
+------------:
+Information>:
+ Lista	LI:LIST;
+ Mät area:|AREA;
+ Räkna allt:|COUNTA;
+ Räkna:|COUNT;
+ ----------:
+ Kalkylator :CALC;
+---------:
+Hårkors till/från	^T:XHTOG;
+Automatisk punktlåsning...:ATCHMODE;
+----------:
+Mapp för egna symboler:|EGNADIR;
+Inställningar EasyEL...:|ELOPTIONS;
+Inställningar EasyCAD>:
+ Text...:TSPEC;
+ Färg...:COLOR;
+ Markeringsfärg...:MCOLOR;
+ Pilhuvud...:ASTYLE;
+ Måttsättning...:DSTYLES;
+ Linjestil:LSTYLE;
+ Fyllnadsstil:FSTYLE;
+ Linjebredd:LWIDTHD;
+ Aktivt snäpp:|isnap;
+ Frames till/från	^F:FRAMETOG;
+ Välj med...   :SELBY;
+ ---------:
+ EasyCAD...:OPTIONS;
+ Verktyg...:|TOOLS;
+----------:
+Designmode	DM:|DM;
+----------:
+Läs in lager:|instbladupd;
+Uppdatera lager>:
+ Standard:|instbladupdm;#Ritramar\IWizard\Lager\Larm.lyr;
+Import:
+Öppna DWG-fil:|INSTOPENDWG2;
+Mät avstånd:|DISTX;
+Explodera:|expl;
+Markera väggar/dörrar:|instflytta;
+Sätt in (eller byt ut) ritram:|instnyram;
+------------:
+Importera skannad bild eller PDF:|IMPORTBMP;
+Ange skala för skannad bild:|SCALEBMP;
+Radera i skannad bild:|ERASEBMP;
+------------:
+Rensa symboldefinitioner:|purgesym;
+Ändra färg på allt:|elnewcolor;;
+Blad:
+Bladhantering	F6:~bytblad;
+Nästa	PageUp:~nxeblad;
+Föregående	PageDown:~lteblad;
+Nästa våning	Ctrl+PageUp:~nxblad;
+Föregående våning	Ctrl+PageDown:~ltblad;
+------------:
+Visa endast symboler:|LARMOR;
+------------:
+Fler ritramar>:
+ Maskera område:|RAMHIDEBOX;
+ Byt ut ritram:|instnyram;
+ ------------:
+ Lägg till en ny ritram:|RAMLAGGTILL;
+ ------------:
+ Ta bort ritram:|RAMERASE;
+Växla mellan ritramar:|RAMVAXLA;
+------------:
+Rita om	^R:~REDRAW;
+Zooma allt :~ZEXT;
+Zooma förinställd vy Hela	^A:~zname;Hela;
+Zooma fönster	^W:~ZWIN;
+Zooma senaste :~ZLAST;
+Rita:
+Linje	L:|lstyle solid;PLINE;
+Ledning	LL:|LEDNING;
+Bussledning:|STAMLEDNING;
+Ledarförbindning:|elinsert #Symbol\Larm\forbind;
+Linje sektionsnummer:|PLINESEKTION;
+-------:
+Ändra bussledning:|inststam;
+Ändra kopplingspunkt	KL:|INSTBYTKOPPL;
+--------:
+Ledningsmarkering:|instlmark;
+Ledning upp/ner>:
+ Ledning upp:|elinsert #Symbol\Larm\uppned;1;
+ Ledning ner:|elinsert #Symbol\Larm\uppned;2;
+ Vertikalt genomgående:|elinsert #Symbol\Larm\uppned;3;
+ -------:
+ Bussledning upp:|elinsert #Symbol\Byggel\Misc\uppned_stam;1;
+ Bussledning ner:|elinsert #Symbol\Byggel\Misc\uppned_stam;2;
+ Bussledning dubbelpil:|elinsert #Symbol\Byggel\Misc\uppned_stam;3;
+Ledningstyp>:
+ Koaxialkabel:|elinsert #Symbol\Larm\ledningstyp;1;
+ Skärmad ledning:|elinsert #Symbol\Larm\ledningstyp;2;
+ Böjlig/flexibel förbindelse:|elinsert #Symbol\Larm\ledningstyp;3;
+ Tvinnad ledning:|elinsert #Symbol\Larm\ledningstyp;4;
+ Skärmad koaxialkabel:|elinsert #Symbol\Larm\ledningstyp;5;
+ ------------:
+ Ej ansluten ledare:|elinsert #Symbol\Larm\ejansluten;1;
+ Isolerad ledare:|elinsert #Symbol\Larm\ejansluten;2;
+Jordtecken>:
+ Jord allmän symbol:|elinsert #Symbol\Larm\jordtecken;1;
+ Skyddsjord:|elinsert #Symbol\Larm\jordtecken;2;
+ Stomme, chassi:|elinsert #Symbol\Larm\jordtecken;3;
+ Potentialutjämnare:|elinsert #Symbol\Larm\jordtecken;4;
+-------:
+Rektangel:|lstyle solid;fstyle hollow;BOX;
+Cirkel:|lstyle solid;fstyle hollow;CIR;
+Båge:|lstyle solid;ARCB;
+Pil:|lstyle solid;PATHA;
+Revideringsmoln>:
+ Revideringsmoln:|lstyle solid;RMOLN;
+ Revideringspil:|lstyle solid;RPIL;
+ Revideringstext:|RMOLNTEXT;
+ Nytt:|RNEW;
+ Radera moln och pilar:|RMOLNERASE;
+-------:
+Måttsättning>:
+ Linjär    :|DIML;
+ Horisontell:|DIMH;
+ Vertikal  :|DIMV;
+ Parallell  :|DIMP;
+ Vinkel   :|DIMA;
+ Radie    :|DIMR;
+ Diameter  :|DIMD;
+ Mät avstånd:|DIST;
+ ------------:
+ Inställning...:DSTYLES;
+Linjal (skallinjal)>:
+ Linjal 0-10 m text skala 50:|elinsert #Symbol\Byggel\Misc\Linjal;1;
+ Linjal 0-10 m text skala 100:|elinsert #Symbol\Byggel\Misc\Linjal;2;
+ Linjal 0-10 m text skala 150:|elinsert #Symbol\Byggel\Misc\Linjal;3;
+ Linjal 0-20 m text skala 200:|elinsert #Symbol\Byggel\Misc\Linjal;4;
+ Linjal 0-20 m text skala 250:|elinsert #Symbol\Byggel\Misc\Linjal;5;
+ Linjal 0-30 m text skala 300:|elinsert #Symbol\Byggel\Misc\Linjal;6;
+ Linjal 0-30 m text skala 350:|elinsert #Symbol\Byggel\Misc\Linjal;7;
+ Linjal 0-40 m text skala 400:|elinsert #Symbol\Byggel\Misc\Linjal;8;
+------------:
+Infoga>:
+ Detalj...:|PAR;
+ Elsymbol:|ELINSERTD;
+ Symbol...:|INSSYMD;
+ Bild...:|INFOGABMP;
+ -----------:
+ Spara detalj:|CPART;
+Ändra:
+Ångra	^Z:~UNDO;
+Gör om	^Y:|REDO;
+--------:
+Radera del av symbol	F8:|ERASESYM;
+Radera	E:|ELERASE;
+Radera i skannad bild:|ERASEBMP;
+------------:
+Kopiera	K:|ELCOPY;
+Flytta	M:|ELMOVE;
+Tänj	S:|ELSTRETCH;
+Redigera text 	F9:|ELTEDIT;
+------------:
+Trimma	T:|trimx;
+Trimma till objekt:|trimto;
+Trimma till korsning	TT:|trimint;
+Bryt	B:|breakx;
+------------:
+Skala:|sca;
+Skala om symboler:|INSTRESCALE;
+Kopiera och skala	KK:|cop;
+Flytta och skala	MM:|mov;
+------------:
+Rotera:|rot;
+Spegla>:
+ Kopiera i spegla X-led:|SPEGLA;
+ Kopiera i spegla Y-led:|SPEGLAY;
+ ---------:
+ Kopiera spegla valfri riktning:|MIRCPY;
+ Spegla och flytta:|MIRROR;
+Kopiera matris:|instcopy;
+Explodera:|EXPL;
+Klippbordet>:
+ Klipp ut	^X:|CLIPCUT;
+ Kopiera	^C:|CLIPCOPY;
+ Klistra in	^V:|ELPASTE;
+ ---------:
+ Inställningar...:|CLIPOPT;
+---------:
+Numerisk ändra	Ä:|edit;
+Visuell ändra	ÄÄ:|DYNEDIT;
+Ändra egenskaper:|egenskaper;
+---------:
+Gruppera:|GROUP;
+Ogruppera:|UNGROUP;
+PLås:
+Ändpunkt	F5:EPT;^D;
+Korspunkt	F4:INT;^D;^D;
+Mittpunkt	F3:MID;^D;
+Centrum	F2:CEN;^D;
+Mitt emellan två punkter	MID2:MID2;^D;^D;
+--------:
+Flytta referenspunkt	REF:REF;
+--------:
+Närmaste punkt på	ON:ON;^D;
+Parallell till	PRL:PRL;^D;
+Vinkelrät mot	PRP:PRP;^D;
+Text:
+Text	F7:|TEXTSBF;
+Redigera text 	F9:|ELTEDIT;
+Räkna upp	U:|tinc;
+Sök:|tfind;
+Sök och ersätt:|treplace;
+Sök i filer:|TFINDFILES;
+------------:
+Symbolförklaring:|INSTFORKLARING;
+Förklaring text med ring:|TBALLINSTFORKLARING;
+Märk symbol:|INSTMARKSYM;
+Materiallista:|INSTMCOUNT;
+Text listor:|TLIST;
+------------:
+Text ritningshuvud:|rithvd;
+------------:
+Text med rektangel / cirkel:|TBALLINST;
+Symboler:
+Symboler i textform	F12:|imenutext;
+----------:
+Inbrott:|imenu #ikoner\Larm\Inbrott.fcw;
+Inbrottcentral:|imenu #ikoner\Larm\InbrottM.fcw;
+Brand:|imenu #ikoner\Larm\Brand.fcw;
+Brandcentral:|imenu #ikoner\Larm\BrandM.fcw;
+----------------:
+CCTV:|imenu #ikoner\Larm\CCTV.fcw;
+Passage:|imenu #ikoner\Larm\Passer.fcw;
+Nätverk:|imenu #ikoner\Larm\Natverk.fcw;
+Nätdon:|imenu #ikoner\Larm\Natdon.fcw;
+----------------:
+Larmdon:|imenu #ikoner\Larm\Larmdon.fcw;
+Överfall:|imenu #ikoner\Larm\Overfall.fcw;
+Område:|imenu #ikoner\Larm\Omrade.fcw;
+Styr och övervakning:|imenu #ikoner\Larm\Styr.fcw;
+----------------:
+Porttelefon:|imenu #ikoner\Larm\Porttelefon.fcw;
+Utrymning:|imenu #ikoner\Larm\Utrymning.fcw;
+Övriga:|imenu #ikoner\Larm\Ovrigt.fcw;
+----------------:
+OR-symboler (äldre):|imenu #ikoner\Larm\OR.fcw;
+----------------:
+OR-symboler SBF 1021-1:|imenu #ikoner\Larm\SBF.fcw;
+Väggar:
+Yttervägg (4 väggar):|RUM;
+Väggar:|VAGG;
+Dörrar och fönster:|dorr;
+Trappa:|trappa;
+Visa skuggade väggar:|vaggskugga;
+Fixa hörn:|horn;
+-------:
+Markering område:|OMRADE;
+Mät områdesyta:|OMRADEYTA;
+Täckningsområde:|larmtarea;
+Kanalisation:
+Kanalisation:|instkanal;
+Håltagning vägg:|DORRM;#Symbol\Byggel\Bygg\Haltagning$450.fcw;
+----------:
+Ledning i mark:|elinsert #Symbol\Larm\forlaggning;1;
+Ledning i rör/kanal:|elinsert #Symbol\Larm\forlaggning;2;
+Ledning i luft:|elinsert #Symbol\Larm\forlaggning;3;
+Ledning på steg:|elinsert #Symbol\Larm\forlaggning;4;
+Ledning i ränna:|elinsert #Symbol\Larm\forlaggning;5;
+Hjälp:
+Webbaserad manual:|MANUAL;
+Övningsmeny:|OVNING;
+Video (komma igång mm):|VIDEO;
+----------------:
+Hjälp:|Opendoc;#FastELH.chm;
+Om:|OM;
+PK Datas hemsida:|PKDATA;
+----------------:
+PK Data Live Support:|LIVESUPPORT;
+---------------------:
+EasyCAD>:
+ Hjälp (engelsk):|HELP;
+ Om:|VER;
+ Hemsida:|WEBINFO;
+#399,EasyEL ikoner:
+#300,Gemensam_Glas:[Sök symbol]|IMENUTEXT;
+#301,larm_Li2:[Inbrott]|imenu #ikoner\Larm\Inbrott.fcw;
+#302,larm_Lb2:[Brand]|imenu #ikoner\Larm\Brand.fcw;
+#303,larm_Lf2:[CCTV]|imenu #ikoner\Larm\CCTV.fcw;
+#304,larm_Lp1:[Passerkontroll]|imenu #ikoner\Larm\Passer.fcw;
+#305,larm_Natverk:[Nätverk]|imenu #ikoner\Larm\Natverk.fcw;
+#306,larm_Ln1:[Nätdon]|imenu #ikoner\Larm\Natdon.fcw;
+#307,larm_Mi8:[Larmdon]|imenu #ikoner\Larm\Larmdon.fcw;
+#308,larm_overfall:[Överfall]|imenu #ikoner\Larm\Overfall.fcw;
+#309,larm_Lo1:[Område]|imenu #ikoner\Larm\Omrade.fcw;
+#310,larm_Styr:[Styr och övervakning]|imenu #ikoner\Larm\Styr.fcw;
+#311,larm_Porttel:[Porttelefon]|imenu #ikoner\Larm\Porttelefon.fcw;
+#312,larm_Lu1:[Utrymning]|imenu #ikoner\Larm\Utrymning.fcw;
+#313,larm_Lt1:[Övrigt]|imenu #ikoner\Larm\Ovrigt.fcw;
+#315,larm_OR:[OR-symboler (äldre)]|imenu #ikoner\Larm\OR.fcw;
+#99,EasyEL zoom:
+#0,Gemensam_zoomin:[Zoom In / HK Zoom Ut]{~ZOUT;2;}~ZIN;2;
+#1,Gemensam_zoomext:[Zoom allt / HK zoom ritram]{~zname;Hela;}~zext;
+#2,Gemensam_zoomwin:[Zoom fönster / HK Zooma senaste]{~ZLAST;}~zwin;
+#4,Gemensam_text:[Text / HK - Andra texter]{|CMENU;#ikoner\cmenu\textLarm.cmn;}|TEXTSBF;
+#5,Gemensam_linje:[Heldragen linje / HK - Andra varianter]{|CMENU;#ikoner\cmenu\LineLarm.cmn;}|lstyle solid;PLINE;
+#6,Gemensam_vagg:[Vägg / HK - Mer vägg]{|CMENU;#ikoner\cmenu\vagg.cmn;}|vagg;
+#7,Gemensam_rekt:[Rektangel / HK - Andra varianter]{|CMENU;#ikoner\cmenu\boxInsta.cmn;}|lstyle solid;fstyle hollow;box;
+#8,Gemensam_cirkel:[Cirkel / HK - Andra varianter]{|CMENU;#ikoner\cmenu\circleInsta.cmn;}|lstyle solid;fstyle hollow;CIR;
+#9,Gemensam_matt:[Linjär måttsättning / HK - Andra varianter]{|CMENU;#ikoner\cmenu\matt.cmn;}|DIML;
+#11,Gemensam_undo:[Ångra / HK Gör om]{redo;}~undo;
+#12,Gemensam_raderaDel:[Radera del av symbol]|erasesym;
+#13,Gemensam_sudd:[Radera]|elerase;
+#14,Gemensam_copy:[Kopiera / HK Klippbordet]{|CMENU;#ikoner\cmenu\copyInst.cmn;}|elcopy;
+#15,Gemensam_flytta:[Flytta / HK - Ändra mer]{|CMENU;#ikoner\cmenu\copyInst.cmn;}|elmove;
+#16,Gemensam_tanj:[Tänj / HK - Ändra mer]{|CMENU;#ikoner\cmenu\copyInst.cmn;}|elstretch;
+#17,Gemensam_edittext:[Redigera text/ HK - Ändra mer]{|CMENU;#ikoner\cmenu\edittext.cmn;}|eltedit;
+#18,Gemensam_trim:[Trimma / HK Mer trimma och bryt upp]{|CMENU;#ikoner\cmenu\trim.cmn;}|trimx;
+#19,Gemensam_matris:[Kopiera matris]|instcopy;
+#20,Gemensam_spegla:[Spegla X-led / HK spegla mer]{|CMENU;ikoner\cmenu\SPEGLA.cmn;}|SPEGLA;
+#21,Gemensam_egensk:[Ändra egenskaper / HK - Ändra mer]{|CMENU;ikoner\cmenu\egensk.cmn;}|egenskaper;
+#23,Gemensam_centrum:[Punktlåsning centrum]CEN;^D;
+#24,Gemensam_mitt:[Punktlåsning mittpunkt]MID;^D;
+#25,Gemensam_int:[Punktlåsning korspunkt]INT;^D;^D;
+#26,Gemensam_ept:[Punktlåsning ändpunkt]EPT;^D;
+#27,Gemensam_mellan:[Punktlåsning mitt emellan två punkter]MID2;^D;^D;
+#199,Ikoner för Mac och touch:
+#100,Knappar_ins:[Insert]KEY_INS;
+#101,Knappar_home:[Home]KEY_HOME;
+#102,Knappar_end:[End]KEY_END;
+#103,Knappar_pgup:[Page Up]KEY_PGUP;
+#104,Knappar_pgdn:[Page Down]KEY_PGDN;
+#106,Knappar_up:[Up]KEY_UP;
+#107,Knappar_down:[Down]KEY_DOWN;
+#108,Knappar_left:[Left]KEY_LEFT;
+#109,Knappar_right:[Right]KEY_RIGHT;
+#111,Knappar_tab:[Tab]KEY_TAB;
